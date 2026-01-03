@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-*: initial;
+
+  --color-white: #ffffff;
+  --color-gray-50: #e9edf5;
+  --color-primary: #e20054;
+
+  --shadow-*: initial;
+  --shadow-xs: 0px 1px 2px 0px #0000000f;
+  --shadow-sm: 0px 2px 2px 0px #00000014;
+  --shadow-md: 0px 2px 3px 0px #00000008;
+  --shadow-lg: 0px 10px 40px 0px #0000000d;
+  --shadow-reverse-sm: 0px -2px 2px 0px #0000000a;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-gray-50);
+  }
+}

@@ -8,7 +8,9 @@
   --color-*: initial;
 
   --color-white: #ffffff;
+  --color-gray-25: #f5f7fa;
   --color-gray-50: #e9edf5;
+  --color-gray-700: #445a74;
   --color-primary: #e20054;
 
   --shadow-*: initial;

@@ -56,6 +56,7 @@ const menuItems = [
             v-if="item.mdIcon"
             :name="item.mdIcon"
             class="hidden md:inline"
+            color="currentColor"
           />
         </ClientOnly>
 

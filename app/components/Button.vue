@@ -5,6 +5,7 @@ const props = defineProps<{
   outline?: boolean
   to?: string | RouteLocationRaw
   icon?: boolean
+  disabled?: boolean
 }>()
 
 const component = computed(() => {
@@ -32,7 +33,9 @@ const classes = computed(() => {
     'leading-4',
     'border',
     'flex',
-    'items-center'
+    'items-center',
+    'justify-center',
+    'transition-all'
   ]
 
   if (props.outline) {
@@ -47,12 +50,19 @@ const classes = computed(() => {
     classes.push('rounded-2xl')
   }
 
+  classes.push(props.disabled ? 'opacity-50' : 'cursor-pointer')
+
   return classes
 })
 </script>
 
 <template>
-  <component :is="component.is" v-bind="component.bind" :class="classes">
+  <component
+    :is="component.is"
+    v-bind="component.bind"
+    :class="classes"
+    :disabled="props.disabled"
+  >
     <slot />
   </component>
 </template>

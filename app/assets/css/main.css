@@ -8,12 +8,14 @@
   --color-*: initial;
 
   --color-white: #ffffff;
+  --color-gray-15: #f8f9fc;
   --color-gray-25: #f5f7fa;
   --color-gray-50: #e9edf5;
   --color-gray-500: #647e9a;
   --color-gray-700: #445a74;
   --color-gray-800: #344456;
   --color-gray-900: #253343;
+  --color-red-200: #f180a9;
   --color-primary: #e20054;
 
   --shadow-*: initial;

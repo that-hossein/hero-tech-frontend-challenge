@@ -21,7 +21,7 @@ const onClear = () => {
     <template v-if="prependIcon">
       <CustomIcon
         :name="prependIcon"
-        class="text-primary"
+        class="text-primary shrink-0"
         color="currentColor"
       />
 

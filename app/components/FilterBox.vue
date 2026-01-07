@@ -12,10 +12,19 @@ if (
   sortFromQuery = route.query.sort.toString()
 }
 
+let categoryFromQuery: string[] = []
+if (route.query.category) {
+  categoryFromQuery = route.query.category
+    ? Array.isArray(route.query.category)
+      ? (route.query.category as string[])
+      : [route.query.category.toString()]
+    : []
+}
+
 const state = reactive({
   searchTerm: route.query.title?.toString() || '',
   sort: sortFromQuery,
-  categories: [] as string[],
+  categories: categoryFromQuery,
   sortOpen: true,
   categoriesOpen: true
 })

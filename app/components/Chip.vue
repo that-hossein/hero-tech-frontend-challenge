@@ -11,7 +11,7 @@ const emits = defineEmits<{
 
 <template>
   <div
-    class="bg-[#FCE5EE] rounded-2xl flex items-center gap-2.5 p-2 text-xs leading-4 text-[#0A2A51]"
+    class="bg-[#FCE5EE] rounded-2xl flex items-center gap-2.5 p-2 text-xs leading-4 text-blue-900"
   >
     <CustomIcon :name="icon" color="currentColor" />
     <span>{{ title }}</span>

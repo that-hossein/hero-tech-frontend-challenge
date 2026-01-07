@@ -76,7 +76,7 @@ const clearCategory = (value: string) => {
 <template>
   <div
     v-if="appliedFilters"
-    class="rounded-3xl bg-white p-4 shadow-md flex flex-col md:flex-row items-center h-max justify-between gap-4"
+    class="rounded-3xl bg-white p-4 shadow-md flex flex-col md:flex-row items-center justify-between gap-4"
   >
     <span class="text-sm leading-4 text-gray-900 shrink-0"
       >فیلترهای اعمال شده</span

@@ -93,7 +93,7 @@ useHead(() => ({
     <FilterBox />
 
     <div
-      class="col-span-full lg:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-x-4 gap-y-6"
+      class="col-span-full lg:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-x-4 gap-y-6 h-max"
     >
       <AppliedFilters class="col-span-full" />
 
@@ -115,7 +115,7 @@ useHead(() => ({
         <div
           v-for="product in products"
           :key="product.id"
-          class="h-max bg-white rounded-3xl p-2 flex flex-col gap-4"
+          class="bg-white rounded-3xl p-2 flex flex-col gap-4"
         >
           <NuxtImg
             :src="product.image"

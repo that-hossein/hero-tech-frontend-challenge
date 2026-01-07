@@ -11,6 +11,9 @@ export default defineNuxtConfig({
   },
 
   modules: ['@nuxt/icon', '@nuxt/image'],
+  image: {
+    dir: 'assets/img'
+  },
   icon: {
     mode: 'css',
     cssLayer: 'base',

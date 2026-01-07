@@ -63,7 +63,7 @@ const menuItems = [
         <span>{{ item.text }}</span>
       </NuxtLink>
 
-      <Button class="gap-2 absolute left-20 md:left-41">
+      <Button class="hidden lg:flex gap-2 absolute left-20 md:left-41">
         <span> تماس </span>
         <CustomIcon name="ic:calling" color="currentColor" />
       </Button>

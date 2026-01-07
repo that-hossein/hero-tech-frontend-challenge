@@ -1,9 +1,11 @@
 <script setup lang="ts"></script>
 
 <template>
-  <div>
+  <div class="flex flex-col gap-6">
     <Header />
 
-    <NuxtPage />
+    <div class="px-4 md:px-20 xl:px-41">
+      <NuxtPage />
+    </div>
   </div>
 </template>

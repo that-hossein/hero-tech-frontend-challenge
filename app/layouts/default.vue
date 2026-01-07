@@ -7,5 +7,7 @@
     <div class="px-4 md:px-20 xl:px-41">
       <NuxtPage />
     </div>
+
+    <Footer />
   </div>
 </template>
